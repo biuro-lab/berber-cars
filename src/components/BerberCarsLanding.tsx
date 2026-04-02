@@ -22,7 +22,7 @@ import React, {
  */
 
 const BOOKING_URL =
-  "https://dobrymechanik.pl/mechanicy/katowice/auto-serwis-dostawcze-berber-cars-geometria-3d.html?dm_source=mechanic_link_46755_button"; // TODO: set your real booking link
+  "https://dobrymechanik.pl/mechanicy/katowice/auto-serwis-berber-cars.html?dm_source=mechanic_link_46755_button"; // TODO: set your real booking link
 const PHONE_E164 = "+48884300404"; // tel link
 const PHONE_HUMAN = "+48 884 300 404";
 const EMAIL = "biuro@berbercars.pl";
