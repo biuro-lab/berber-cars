@@ -1532,18 +1532,21 @@ export default function BerberCarsLanding() {
               role: t.roleServiceAdvisor,
               name: t.nameManager,
               img: "/team/manager.jpg",
+              photoPosition: "50% 56%",
             },
             {
               key: "owner1",
               role: t.roleOwner,
               name: t.nameOwner,
               img: "/team/IMG_3534.PNG",
+              photoPosition: "40% 0%",
             },
             {
               key: "owner2",
               role: t.roleOwner,
               name: t.nameOwner,
               img: "/team/owner_2.JPG",
+              photoPosition: "50% 92%",
             },
           ].map((m) => (
             <article
@@ -1554,7 +1557,8 @@ export default function BerberCarsLanding() {
                 <img
                   src={m.img}
                   alt={`${m.name} — ${m.role}`}
-                  className="w-full h-[480px] object-cover object-center select-none"
+                  className="aspect-square w-full object-cover select-none"
+                  style={{ objectPosition: m.photoPosition }}
                   loading="lazy"
                   draggable={false}
                 />
