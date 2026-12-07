@@ -1531,7 +1531,7 @@ export default function BerberCarsLanding() {
               key: "manager",
               role: t.roleServiceAdvisor,
               name: t.nameManager,
-              img: "/team/manager.jpg",
+              img: "/team/IMG_6945.jpg",
             },
             {
               key: "owner1",
@@ -1554,7 +1554,7 @@ export default function BerberCarsLanding() {
                 <img
                   src={m.img}
                   alt={`${m.name} — ${m.role}`}
-                  className="w-full h-[480px] object-cover object-center select-none"
+                  className={`w-full h-[480px] object-center select-none ${m.key === "manager" ? "object-contain" : "object-cover"}`}
                   loading="lazy"
                   draggable={false}
                 />
