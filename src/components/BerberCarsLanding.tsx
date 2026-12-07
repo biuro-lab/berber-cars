@@ -1531,7 +1531,7 @@ export default function BerberCarsLanding() {
               key: "manager",
               role: t.roleServiceAdvisor,
               name: t.nameManager,
-              img: "/team/manager.JPG",
+              img: "/team/manager.jpg",
             },
             {
               key: "owner1",
