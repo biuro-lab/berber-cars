@@ -249,12 +249,14 @@ const i18n = {
 type ServiceImage = {
   key: string;
   img: string;
+  logo?: string;
 };
 
 type ServiceItem = {
   id: string;
   service: string;
   image: string;
+  logo?: string;
 };
 
 const WARSZTAT_IMAGES: ServiceImage[] = [
@@ -264,7 +266,11 @@ const WARSZTAT_IMAGES: ServiceImage[] = [
   { key: "chiptuning", img: "/services/Chip-tuning.png" },
   { key: "ac", img: "/services/Klimatyzacja.png" },
   { key: "tyres", img: "/services/Wulkanizacja.png" },
-  { key: "tyre-storage", img: "/services/Hotel opon.jpg" },
+  {
+    key: "tyre-storage",
+    img: "/services/Hotel opon.jpg",
+    logo: "/brand/Berber Warsztat LOGO Biale 1500x1500.png",
+  },
 ];
 
 const LAKIERNIA_IMAGES: ServiceImage[] = [
@@ -565,6 +571,7 @@ function ServicesCarousel({
         id: `${type}-${image?.key ?? "service"}-${index}`,
         service,
         image: image?.img ?? fallbackImage,
+        logo: image?.logo,
       };
     });
   }, [services, serviceImages, type]);
@@ -817,7 +824,7 @@ function ServicesCarousel({
                   }`}
                 >
                   <div
-                    className={`rounded-2xl border overflow-hidden shadow-lg transition-colors duration-500 aspect-square ${
+                    className={`relative rounded-2xl border overflow-hidden shadow-lg transition-colors duration-500 aspect-square ${
                       isActive
                         ? "border-white/10 bg-white/10 hover:bg-white/15"
                         : "border-white/5 bg-white/5"
@@ -830,6 +837,15 @@ function ServicesCarousel({
                       loading="lazy"
                       draggable={false}
                     />
+                    {item.logo && (
+                      <img
+                        src={item.logo}
+                        alt=""
+                        className="pointer-events-none absolute -right-[4%] -bottom-[8%] w-[43%] drop-shadow-md"
+                        loading="lazy"
+                        draggable={false}
+                      />
+                    )}
                   </div>
                   <div
                     className={`text-center text-base sm:text-lg transition-colors select-none min-h-[3rem] flex items-center justify-center ${
