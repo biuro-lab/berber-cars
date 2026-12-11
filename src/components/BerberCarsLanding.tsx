@@ -13,17 +13,14 @@ import React, {
  * BERBER CARS — Single‑Page Frontend (React + Tailwind)
  * - Dark, brutal style; bold headings (Bebas/Anton vibe via Tailwind utilities)
  * - Hero with soft "smoke" animation (CSS only, reduced-motion friendly)
- * - Primary CTA leads to external booking URL
+ * - Primary CTA opens WhatsApp for booking
  * - Google Maps embed with dark overlay + "How to get there" buttons
  * - Header/Footer with WhatsApp, Telegram, Instagram; Phone & Email clickable
  * - Simple i18n (PL default) with UA/RU/EN
- *
- * Replace BOOKING_URL with your real link.
  */
 
-const BOOKING_URL =
-  "https://dobrymechanik.pl/mechanicy/katowice/auto-serwis-berber-cars.html?dm_source=mechanic_link_46755_button"; // TODO: set your real booking link
 const PHONE_E164 = "+48884300404"; // tel link
+const WHATSAPP_URL = `https://wa.me/${PHONE_E164.slice(1)}`;
 const PHONE_HUMAN = "+48 884 300 404";
 const EMAIL = "biuro@berbercars.pl";
 const ADDRESS_TEXT = "Roździeńska 41, 40-382 Katowice";
@@ -1315,7 +1312,7 @@ export default function BerberCarsLanding() {
           <div className="flex flex-col items-end text-right">
             <div className="flex flex-wrap items-center justify-end gap-3">
               <a
-                href={BOOKING_URL}
+                href={WHATSAPP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center rounded-2xl px-6 py-3 text-base font-semibold uppercase tracking-wide bg-rose-600 hover:bg-rose-500 active:bg-rose-700 transition"
@@ -1333,7 +1330,7 @@ export default function BerberCarsLanding() {
             <div className="mt-4 flex items-center justify-end gap-4 text-sm text-neutral-300">
               <a
                 className="inline-flex items-center gap-2 hover:text-white transition"
-                href={`https://wa.me/${PHONE_E164.replace("+", "")}`}
+                href={WHATSAPP_URL}
                 target="_blank"
                 rel="noreferrer"
               >
@@ -1616,7 +1613,7 @@ export default function BerberCarsLanding() {
           <div className="flex items-center gap-4 text-neutral-300">
             <a
               className="inline-flex items-center gap-2 hover:text-white transition"
-              href={`https://wa.me/${PHONE_E164.replace("+", "")}`}
+              href={WHATSAPP_URL}
               target="_blank"
               rel="noreferrer"
               aria-label="WhatsApp"
@@ -1683,7 +1680,7 @@ function Header({
         </div>
         <div className="flex items-center gap-4">
           <a
-            href={BOOKING_URL}
+            href={WHATSAPP_URL}
             target="_blank"
             rel="noreferrer"
             className="hidden sm:inline-flex rounded-xl bg-rose-600 hover:bg-rose-500 active:bg-rose-700 px-4 py-2 text-sm font-semibold uppercase tracking-wide"
@@ -1702,7 +1699,7 @@ function Header({
           >
             <a
               className="hover:text-white"
-              href={`https://wa.me/${PHONE_E164.replace("+", "")}`}
+              href={WHATSAPP_URL}
               target="_blank"
               rel="noreferrer"
               aria-label="WhatsApp"
