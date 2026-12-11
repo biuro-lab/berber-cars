@@ -28,7 +28,7 @@ const PHONE_HUMAN = "+48 884 300 404";
 const EMAIL = "biuro@berbercars.pl";
 const ADDRESS_TEXT = "Roździeńska 41, 40-382 Katowice";
 const TELEGRAM_HANDLE = "berberwarsztat";
-const INSTAGRAM_URL = "https://www.instagram.com/berbercarserwis/";
+const INSTAGRAM_URL = "https://www.instagram.com/berbercars/";
 
 const GMAPS_COORDS = "50.260655285313305,19.07732689031581";
 const GMAPS_EMBED = `https://www.google.com/maps?q=${GMAPS_COORDS}&output=embed`;
