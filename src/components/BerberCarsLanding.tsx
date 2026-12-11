@@ -264,7 +264,7 @@ const WARSZTAT_IMAGES: ServiceImage[] = [
   { key: "chiptuning", img: "/services/Chip-tuning.png" },
   { key: "ac", img: "/services/Klimatyzacja.png" },
   { key: "tyres", img: "/services/Wulkanizacja.png" },
-  { key: "tyre-storage", img: "/services/Wulkanizacja.png" },
+  { key: "tyre-storage", img: "/services/Hotel opon.jpg" },
 ];
 
 const LAKIERNIA_IMAGES: ServiceImage[] = [
