@@ -70,6 +70,7 @@ const i18n = {
       "Chip‑tuning",
       "Klimatyzacja",
       "Wulkanizacja",
+      "Hotel opon",
     ],
     lakierniaServices: [
       "Lokalne malowanie i farba",
@@ -121,6 +122,7 @@ const i18n = {
       "Чіп‑тюнінг",
       "Кондиціонер",
       "Шиномонтаж",
+      "Зберігання шин",
     ],
     lakierniaServices: [
       "Локальний ремонт і фарбування",
@@ -172,6 +174,7 @@ const i18n = {
       "Чип‑тюнинг",
       "Кондиционер",
       "Шиномонтаж",
+      "Хранение шин",
     ],
     lakierniaServices: [
       "Локальный ремонт и покраска",
@@ -223,6 +226,7 @@ const i18n = {
       "Chip‑tuning",
       "Air‑con",
       "Tyres",
+      "Tyre storage",
     ],
     lakierniaServices: [
       "Local repair and painting",
@@ -260,6 +264,7 @@ const WARSZTAT_IMAGES: ServiceImage[] = [
   { key: "chiptuning", img: "/services/Chip-tuning.png" },
   { key: "ac", img: "/services/Klimatyzacja.png" },
   { key: "tyres", img: "/services/Wulkanizacja.png" },
+  { key: "tyre-storage", img: "/services/Wulkanizacja.png" },
 ];
 
 const LAKIERNIA_IMAGES: ServiceImage[] = [
